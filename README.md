@@ -1,4 +1,4 @@
-# 🏦 Bank Management System (C++ OOP)
+# Bank Management System (C++ OOP)
 
 A menu-driven console banking system written in **C++**, built as an
 **Object Oriented Programming** semester project (May 2023).
@@ -9,9 +9,9 @@ the program closes.
 
 ---
 
-## ✨ Features
+## Features
 
-### 👤 Customer
+### Customer
 - Login with username and password (3 attempts)
 - View account details and check balance
 - Deposit and withdraw money
@@ -19,13 +19,13 @@ the program closes.
 - View transaction history
 - Change password
 
-### 🧑‍💼 Employee
+###  Employee
 - Open a new customer account (Savings or Current)
 - View all customers and search by account number
 - Cash deposit / withdraw at the counter
 - Close a customer account
 
-### 👔 Manager
+### Manager
 - Add and remove employees
 - Update employee salary
 - Run monthly update (profit for Savings, fee for Current)
@@ -34,7 +34,7 @@ the program closes.
 
 ---
 
-## 🧠 OOP Concepts Used
+##  OOP Concepts Used
 
 | Concept | Where it is used |
 |---|---|
@@ -64,7 +64,7 @@ Bank  ---has---> Customers[], Employees[], Manager
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 BankManagementSystem/
@@ -91,7 +91,7 @@ so no file is added twice.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 > **Note:** Compile only `main.cpp`. It already includes all other files.
 
@@ -111,7 +111,7 @@ If you added all files, right-click each other `.cpp` file →
 
 ---
 
-## 🔑 Demo Logins
+## Demo Logins
 
 Demo data is created automatically the first time you run the program.
 
@@ -126,7 +126,7 @@ Data is saved in `bankdata.txt`. Delete this file to start fresh.
 
 ---
 
-## 📋 Account Rules
+## Account Rules
 
 | Account Type | Rule |
 |---|---|
@@ -135,7 +135,7 @@ Data is saved in `bankdata.txt`. Delete this file to start fresh.
 
 ---
 
-## 🖥️ Sample Output
+## Sample Output
 
 ```
 ==================================================
@@ -163,7 +163,7 @@ Balance        : Rs. 50000.00
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 - **Language:** C++ (C++11)
 - **Concepts:** Object Oriented Programming, File Handling
@@ -171,6 +171,6 @@ Balance        : Rs. 50000.00
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
